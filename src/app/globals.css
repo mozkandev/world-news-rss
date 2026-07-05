@@ -283,6 +283,24 @@ h3 {
   border-color: rgba(125, 211, 252, 0.22);
 }
 
+.skeletonCard {
+  min-height: 360px;
+  background:
+    linear-gradient(110deg, rgba(255,255,255,0.02) 8%, rgba(255,255,255,0.08) 18%, rgba(255,255,255,0.02) 33%),
+    rgba(255,255,255,0.03);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+
+.skeletonGrid .skeletonCard:nth-child(odd) {
+  min-height: 390px;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
 .newsCardLink {
   display: grid;
   grid-template-rows: 180px auto;
