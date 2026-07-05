@@ -1,0 +1,31 @@
+{
+  "name": "world-news-rss",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal RSS news site with a clean slider UI",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "keywords": [
+    "news",
+    "rss",
+    "nextjs",
+    "minimal-ui"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "next": "^16.2.10",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^6.0.3"
+  }
+}
